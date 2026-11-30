@@ -56,7 +56,7 @@ group :development, :test do
   # Browser-driven system/e2e specs.
   gem "capybara", "~> 3.40"
   # Headless Chrome driver (uses the CDP; drives Google Chrome via Ferrum).
-  gem "cuprite", "~> 0.17"
+  gem "cuprite", "~> 0.21"
 end
 
 group :development do
